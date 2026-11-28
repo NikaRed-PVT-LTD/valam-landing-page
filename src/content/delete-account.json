@@ -1,10 +1,10 @@
 {
   "seo": {
     "title": "Delete Your Valam Account and Data | Valam",
-    "description": "Delete your Valam account and cloud data in the app in under a minute, remove data on your phone, or request deletion by email. See exactly what is erased and what is kept."
+    "description": "Delete your Valam account and cloud data in Valam or Maligai in under a minute, remove data on your phone, or request deletion by email. See exactly what is erased and what is kept."
   },
   "title": "Delete your account",
-  "intro": "You can delete your Valam account yourself, inside the app, in under a minute. This page explains how, what is erased, what is kept, and what to do if you cannot open the app.",
+  "intro": "You can delete your Valam account yourself, inside Valam or Maligai, in under a minute. Maligai, our grocery app, uses the same account, so deleting it in either app deletes it for both. This page explains how, what is erased, what is kept, and what to do if you cannot open the app.",
   "options": [
     {
       "id": "in-app",
@@ -16,7 +16,8 @@
         "Under Account, tap Delete account. If you are on the Valam Plus screen, you will find the same button at the bottom.",
         "Read the summary, then tap Delete account to confirm.",
         "If you signed in a while ago, Valam asks you to sign in again to prove it is you, then finishes the deletion.",
-        "You will see a message that your account was deleted. Syncing stops and you are signed out."
+        "You will see a message that your account was deleted. Syncing stops and you are signed out.",
+        "In Maligai: open Settings, and under Sync with Valam tap Delete account. It deletes the same account and works the same way."
       ]
     },
     {
@@ -25,8 +26,8 @@
       "audience": "If you subscribed to Valam Plus",
       "body": "Deleting your account does not cancel a subscription, because purchases are managed by Apple or Google. Cancel it so you are not billed again.",
       "steps": [
-        "On iPhone, open Settings, tap your name, then Subscriptions, choose Valam and tap Cancel Subscription.",
-        "On Android, open Google Play, tap your profile picture, then Payments and subscriptions, Subscriptions, choose Valam and tap Cancel subscription."
+        "On iPhone, open Settings, tap your name, then Subscriptions, choose Valam (or Maligai, if you subscribed there) and tap Cancel Subscription.",
+        "On Android, open Google Play, tap your profile picture, then Payments and subscriptions, Subscriptions, choose Valam (or Maligai, if you subscribed there) and tap Cancel subscription."
       ]
     },
     {
@@ -37,7 +38,8 @@
       "steps": [
         "Export a backup first if you may want your data later (Settings, then Backup).",
         "On iPhone, press and hold the Valam icon, choose Remove App, then Delete App. On Android, press and hold the icon and choose Uninstall.",
-        "Delete any backup files (.fbak) you saved to Files, iCloud Drive or Google Drive, and any sync folder Valam created in your own iCloud or Google Drive."
+        "Delete any backup files (.fbak) you saved to Files, iCloud Drive or Google Drive, and any sync folder Valam created in your own iCloud or Google Drive.",
+        "In Maligai, open Settings, then Erase all data, or uninstall the app. Delete any sync folder Maligai created in your own iCloud or Google Drive."
       ]
     },
     {
@@ -61,7 +63,8 @@
       "Your Mathi credit balance and its history",
       "Your Plus entitlement record on our server",
       "Any entry that lets friends find you by email or phone",
-      "Invite codes you made or used, and invitations you sent that have not been opened"
+      "Invite codes you made or used, and invitations you sent that have not been opened",
+      "Maligai's record of where your sealed sync copy is kept, and its free-month record"
     ]
   },
   "kept": {

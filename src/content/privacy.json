@@ -1,12 +1,13 @@
 {
   "seo": {
     "title": "Privacy Policy | Valam",
-    "description": "How Valam handles your data. Your money data stays encrypted on your phone. What an optional account sends, why, where it is held, and your rights under India's DPDP Act and Singapore's PDPA."
+    "description": "How Valam and Maligai handle your data. Your data stays encrypted on your phone. What an optional account sends, why, where it is held, and your rights under India's DPDP Act and Singapore's PDPA."
   },
   "title": "Privacy Policy",
-  "intro": "This notice explains what Valam keeps on your phone, what an optional account sends to Valam's server and its service providers, why, where it is held, and how to withdraw consent or use your rights under India's Digital Personal Data Protection Act, 2023 and, if you live in Singapore, Singapore's Personal Data Protection Act 2012 (PDPA). It says the same as the notice inside the app (Settings, then What Valam stores and how). It covers the Valam mobile app and this website.",
+  "intro": "This notice explains what Valam keeps on your phone, what an optional account sends to Valam's server and its service providers, why, where it is held, and how to withdraw consent or use your rights under India's Digital Personal Data Protection Act, 2023 and, if you live in Singapore, Singapore's Personal Data Protection Act 2012 (PDPA). It says the same as the notice inside the app (Settings, then What Valam stores and how). It covers the Valam mobile app, Maligai, our grocery app (section 5), and this website.",
   "summary": [
     "Without an account, your money data stays encrypted on your phone and none of your personal data reaches Valam.",
+    "Maligai, our grocery app, works the same way: your lists, prices and budget stay encrypted on your phone, and its optional account is your Valam account.",
     "You only need an account for Plus. It holds your sign-in, plan and credits, and, only if you turn them on, sealed sync, shared groups, \"Let friends find me\" and Think harder.",
     "No ads, analytics or crash reporting in the app, and we never sell your data.",
     "Turn any optional feature off in Settings as easily as you turned it on, or delete your account there.",
@@ -18,7 +19,7 @@
       "id": "who-we-are",
       "heading": "1. Who we are",
       "body": [
-        "Valam (வளம்) is a personal finance app with an AI coach called Mathi. Valam is provided by Nika Red Private Limited, a company in India. In this notice, we, us and our mean Nika Red Private Limited, which is the Data Fiduciary (under India's DPDP Act) and the organisation responsible (under Singapore's PDPA) for the personal data described in section 4. Our Data Protection Officer answers privacy questions and requests at dpo@valam.io (section 14)."
+        "Valam (வளம்) is a personal finance app with an AI coach called Mathi. Valam is provided by Nika Red Private Limited, a company in India. In this notice, we, us and our mean Nika Red Private Limited, which is the Data Fiduciary (under India's DPDP Act) and the organisation responsible (under Singapore's PDPA) for the personal data described in section 4. Our Data Protection Officer answers privacy questions and requests at dpo@valam.io (section 15)."
       ]
     },
     {
@@ -68,8 +69,24 @@
       ]
     },
     {
+      "id": "maligai",
+      "heading": "5. Maligai",
+      "body": [
+        "Maligai (மளிகை) is our grocery list, price and budget app. Nika Red Private Limited provides it too, and this notice covers it. Maligai follows the same rules as Valam:"
+      ],
+      "list": [
+        "Without an account: your lists, prices, purchases, budget and wishlist stay on your phone in an encrypted database, with keys sealed by the Secure Enclave or Android Keystore. None of them reach us. Maligai has no ads, analytics or crash reporting.",
+        "What it connects to without an account: RevenueCat, to show Valam Plus prices using a random id that isn't linked to you, and Firebase App Check, as in section 3.",
+        "A Maligai account is a Valam account. Signing in shows the same notice and \"I'm 18 or older and I agree\", and the account holds what section 4 describes. Each account gets one free month of Valam Plus in Maligai, separate from Valam's, and we record which app gave each free month and when.",
+        "Sync (only if you turn it on): your lists, prices and budget are sealed with your recovery key before they leave the phone, then kept in your own iCloud or Google Drive, or on Valam's server with the hosted add-on. We can't read them. Valam's server also records where your sealed copy is kept (iCloud, Google Drive or Valam's server), so your other phones can find it.",
+        "Google Drive on iPhone: if you choose it, Maligai signs in to Google with access only to its own app folder in your Drive, and keeps that sign-in encrypted on your phone.",
+        "Permissions: Maligai asks only for Face ID, fingerprint or your phone PIN to unlock. It doesn't read SMS, contacts or location, and doesn't use the microphone.",
+        "Delete account in Maligai's Settings deletes your Valam account, for both apps, as section 11 describes. Erase all data in Maligai's Settings deletes what is on your phone."
+      ]
+    },
+    {
       "id": "website",
-      "heading": "5. This website",
+      "heading": "6. This website",
       "body": [
         "This website has no analytics, advertising or tracking, and sets no cookies. It is hosted on GitHub Pages, which may log visitors' IP addresses to keep the service secure.",
         "Launch list: if you give your email on this website, we use it only to tell you when Valam launches. Write to dpo@valam.io at any time to be removed.",
@@ -78,7 +95,7 @@
     },
     {
       "id": "what-we-do-not-collect",
-      "heading": "6. What we do not do",
+      "heading": "7. What we do not do",
       "body": [],
       "list": [
         "We do not show advertising in the app.",
@@ -89,7 +106,7 @@
     },
     {
       "id": "permissions",
-      "heading": "7. Device permissions",
+      "heading": "8. Device permissions",
       "body": [
         "Valam asks for permissions only when a feature needs them, and the app works without the optional ones."
       ],
@@ -103,7 +120,7 @@
     },
     {
       "id": "service-providers",
-      "heading": "8. Service providers and where data is held",
+      "heading": "9. Service providers and where data is held",
       "body": [
         "Valam's server is Google Cloud in Mumbai (asia-south1). Firebase Authentication, Google Gemini and RevenueCat may process data outside India. Each works for Valam as a service provider and processes data only to provide its service.",
         "If you live outside India, such as in Singapore, your account data is transferred to India, and the providers above may process it in other countries. Each is bound by a contract with Valam (its data processing terms) to protect it to a standard at least comparable to Singapore's PDPA. You agree to this transfer when you create an account, after reading the short notice in the app."
@@ -118,7 +135,7 @@
     },
     {
       "id": "security",
-      "heading": "9. Security",
+      "heading": "10. Security",
       "body": [
         "Your data is encrypted on the phone with keys sealed in secure hardware, as described in section 2. What an account syncs or shares is sealed on your phone before it leaves, so Valam's server holds it without being able to read it. Backups are encrypted with a key derived from your passphrase.",
         "Because we do not hold your keys, we cannot recover your data if you lose both your device access and your recovery key. No system is perfectly secure, but we design to limit harm if any part is exposed.",
@@ -127,7 +144,7 @@
     },
     {
       "id": "retention",
-      "heading": "10. Keeping and deleting data",
+      "heading": "11. Keeping and deleting data",
       "body": [
         "Data on your phone stays until you delete it. Delete everything in Settings also erases your phone's data by destroying its keys first.",
         "Delete account in Settings erases what Valam's server holds for your account straight away. If you ask us by email instead, we do it after checking the request is yours. Some records stay after deletion: the free-month fingerprint described in section 4; the sealed entries you added to shared groups, which stay with the other members because their balances depend on them, along with your account id as a former member; and limited records we must keep for a time where the law requires it. Apple and Google keep purchase records under their own policies, and RevenueCat, as our service provider, keeps the purchase record linked to your account id.",
@@ -136,7 +153,7 @@
     },
     {
       "id": "your-rights",
-      "heading": "11. Your choices and rights",
+      "heading": "12. Your choices and rights",
       "body": [
         "Without an account, all your data is on your phone and in your hands: export it with a backup, edit it, or use Delete everything. For what Valam's server holds about your account, you can:"
       ],
@@ -151,21 +168,21 @@
     },
     {
       "id": "children",
-      "heading": "12. Children",
+      "heading": "13. Children",
       "body": [
         "Valam accounts are for people aged 18 or older, and you confirm this when you sign up. We do not knowingly hold personal data about children. If you believe a child has an account, contact us and we will delete it."
       ]
     },
     {
       "id": "changes",
-      "heading": "13. Changes to this notice",
+      "heading": "14. Changes to this notice",
       "body": [
         "We change the date at the top when we update this notice. If what an account holds or why changes, the app asks for your agreement again before it continues."
       ]
     },
     {
       "id": "contact",
-      "heading": "14. Data Protection Officer and how to make a request",
+      "heading": "15. Data Protection Officer and how to make a request",
       "body": [
         "Our Data Protection Officer handles privacy questions, access and correction requests, other rights requests and grievances. Write to dpo@valam.io. Write from, or mention, the email address or phone number you sign in with (or say whether you use Apple or Google sign-in), so we can find your account. We reply within 30 days, or tell you within 30 days when we will."
       ]

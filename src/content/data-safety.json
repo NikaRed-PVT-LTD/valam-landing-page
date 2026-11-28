@@ -4,7 +4,7 @@
     "description": "A plain summary of Valam's data safety: what stays on your phone, what is collected only if you opt in, who it is shared with, how it is encrypted, and how to delete it."
   },
   "title": "Data safety",
-  "intro": "A clear summary of what Valam collects, what it shares, how it is protected and how you can delete it. For the full legal wording, read the Privacy Policy.",
+  "intro": "A clear summary of what Valam collects, what it shares, how it is protected and how you can delete it. Maligai, our grocery app, follows the same practices. For the full legal wording, which covers both apps, read the Privacy Policy.",
   "highlights": [
     { "icon": "lock", "title": "Your ledger stays on your phone", "body": "Transactions, accounts, goals and chats with Mathi are stored in an encrypted vault on your device. We never receive them." },
     { "icon": "shield", "title": "No ads, no tracking", "body": "No advertising, no third party analytics or tracking SDKs, and we never sell or rent your personal data." },

@@ -129,7 +129,7 @@
       "imageAlt": "A budget plan with a daily spending figure, shown next to Valam's Plan screen",
       "tags": ["budget", "saving", "monthly planning"],
       "blocks": [
-        { "type": "p", "text": "Most budgets fail for one reason: they are too strict to live with. A good budget is not a punishment. It is a plan that tells your money where to go before the month begins." },
+        { "type": "p", "text": "Most budgets fail for one reason: they are too strict to live with. A good budget is a plan that tells your money where to go before the month begins." },
         { "type": "h2", "text": "Step 1: Start with what actually comes in" },
         { "type": "p", "text": "Write down your take home income, the amount that reaches your bank account. If your income changes each month, use the lowest of the last three months. This keeps the plan safe in a weak month." },
         { "type": "h2", "text": "Step 2: List the bills you cannot skip" },
@@ -222,7 +222,7 @@
       "imageAlt": "Valam's Plan screen showing the roadmap level Stability",
       "tags": ["financial planning", "roadmap", "financial independence"],
       "blocks": [
-        { "type": "p", "text": "Money advice often arrives as a long list: invest, insure, save, cut debt, plan for retirement. The hard part is knowing what to do first. A roadmap puts those steps in order, so you always know the next one." },
+        { "type": "p", "text": "Money advice often arrives as a long list: invest, insure, save, cut debt, plan for retirement. A roadmap puts those steps in order, so you always know the next one." },
         { "type": "h2", "text": "1. Foundation" },
         { "type": "p", "text": "Know where your money goes. Track spending for a month, list your accounts and debts, and make sure bills are paid on time." },
         { "type": "h2", "text": "2. Stability" },
@@ -249,7 +249,7 @@
       "imageAlt": "A debt free date next to Mathi explaining a loan payoff plan in the Valam app",
       "tags": ["loan", "EMI", "prepayment"],
       "blocks": [
-        { "type": "p", "text": "Early in a loan, most of each EMI goes toward interest. That is why extra payments made early have an outsized effect. Understanding this can save you a meaningful sum." },
+        { "type": "p", "text": "Early in a loan, most of each EMI goes toward interest. That is why extra payments made early save the most." },
         { "type": "h2", "text": "How an EMI is split" },
         { "type": "p", "text": "Each month, interest is charged on the outstanding balance. The rest of your EMI reduces the principal. As the balance falls, interest falls too, and more of the EMI goes to principal." },
         { "type": "h2", "text": "Two ways to use extra money" },
@@ -272,7 +272,7 @@
       "imageAlt": "Valam's Home screen with net worth, stored encrypted on the phone",
       "tags": ["privacy", "security", "offline"],
       "blocks": [
-        { "type": "p", "text": "Your transactions describe how you live: where you shop, what you earn, who you pay and when. That is sensitive information, and it deserves careful handling." },
+        { "type": "p", "text": "Your transactions describe how you live: where you shop, what you earn, who you pay and when. That is sensitive information." },
         { "type": "h2", "text": "The cloud trade off" },
         { "type": "p", "text": "Many finance apps upload your data so they can analyse it on their servers. This can be convenient, but it creates a copy of your financial life outside your control. That copy can be breached, shared with partners, or used for advertising." },
         { "type": "h2", "text": "What local first means" },

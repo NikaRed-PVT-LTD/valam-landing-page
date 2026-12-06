@@ -140,7 +140,7 @@
   "showcase": {
     "eyebrow": "Mathi makes it easy",
     "title": "Skip the spreadsheets. Just ask Mathi.",
-    "subtitle": "Real questions, answered with your own numbers. Here is what Mathi takes off your plate.",
+    "subtitle": "Real questions, answered with your own numbers.",
     "screens": [
       {
         "id": "safe",
@@ -273,7 +273,7 @@
     "id": "privacy",
     "eyebrow": "Privacy and security",
     "title": "Built so we could not read your data even if we wanted to",
-    "subtitle": "Security is not a feature we added. It is how Valam is built.",
+    "subtitle": "Valam is built so that your data stays on your phone, locked with keys only you hold.",
     "items": [
       {
         "icon": "lock",
@@ -430,7 +430,7 @@
         "description": "How Valam protects your money data: a hardware protected vault, encrypted database and backups, a recovery key, no ads and no tracking."
       },
       "title": "Built so we could not read your data",
-      "intro": "Security is not a feature we added. It is how Valam is built.",
+      "intro": "Valam is built so that your data stays on your phone, locked with keys only you hold.",
       "crumb": "Privacy and security"
     },
     "pricing": {

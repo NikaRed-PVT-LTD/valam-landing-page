@@ -56,7 +56,7 @@
       "description": "Install Valam, lock it with your fingerprint, Face ID or phone PIN, and add your main bank account. A step by step guide to the first two minutes.",
       "minutes": 2,
       "plan": "Free",
-      "intro": "Valam needs no sign up and no email. Setup has three short screens: a welcome, a lock and your main bank account. Here is what each one does.",
+      "intro": "Valam needs no sign up and no email. Setup has three short screens: a welcome, a lock and your main bank account.",
       "needs": [
         "An Android phone with a screen lock (PIN, pattern, fingerprint or face unlock)",
         "The current balance of the bank account your salary lands in",
@@ -132,7 +132,7 @@
       "description": "A screen by screen tour of Valam. What Home, Activity, Mathi, Plan and Wealth show, where each feature lives and a simple daily, weekly and monthly routine.",
       "minutes": 5,
       "plan": "Free",
-      "intro": "Valam has five tabs and one add button. Once you know what each tab is for, every feature is two taps away. Here is the tour, then a simple routine that keeps your numbers right.",
+      "intro": "Valam has five tabs and one add button. Once you know what each tab is for, every feature is two taps away. A simple routine at the end keeps your numbers right.",
       "steps": [
         {
           "title": "Home: your money at a glance",

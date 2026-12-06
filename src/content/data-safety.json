@@ -11,7 +11,7 @@
     { "icon": "check", "title": "No account needed", "body": "The free app works fully without signing in. An account exists only if you choose Plus, sync, shared groups or the free month." },
     { "icon": "key", "title": "Encrypted, with keys only you hold", "body": "Data is encrypted on the device and in transit. Because we do not hold your keys, we cannot read your data." },
     { "icon": "backup", "title": "Delete any time", "body": "Delete your account and cloud data yourself in Settings. Server data is erased straight away, apart from the few records listed below." },
-    { "icon": "eye", "title": "Optional means optional", "body": "Sync, groups and cloud reasoning are off until you turn them on, and you can turn them off again whenever you like." }
+    { "icon": "eye", "title": "Optional features start off", "body": "Sync, groups and cloud reasoning are off until you turn them on, and you can turn them off again whenever you like." }
   ],
   "collected": {
     "title": "What data is collected",

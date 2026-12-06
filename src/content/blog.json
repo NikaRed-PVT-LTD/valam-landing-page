@@ -29,6 +29,7 @@
     {
       "slug": "how-chit-funds-work-and-their-real-return",
       "title": "How chit funds work, and how to find their real return",
+      "seoTitle": "How chit funds work and their real return | Valam",
       "description": "Chit funds explained simply: monthly contributions, the auction, the dividend and the prize, plus how to tell whether your chit is earning or costing you.",
       "category": "Saving",
       "date": "2026-11-13",
@@ -53,6 +54,7 @@
     {
       "slug": "avalanche-vs-snowball-which-debt-payoff-method",
       "title": "Avalanche vs snowball: which debt payoff method is right for you?",
+      "seoTitle": "Avalanche vs snowball: best debt payoff method | Valam",
       "description": "Compare the avalanche and snowball methods for paying off loans and credit cards, with a worked example in rupees and when each one makes sense.",
       "category": "Loans",
       "date": "2026-11-10",
@@ -76,6 +78,7 @@
     {
       "slug": "how-to-track-upi-spending",
       "title": "How to track UPI spending without typing every payment",
+      "seoTitle": "How to track UPI spending without typing | Valam",
       "description": "UPI makes paying effortless and tracking hard. Here is how to keep track of small UPI payments using bank SMS, categories and a weekly review.",
       "category": "Budgeting",
       "date": "2026-11-07",
@@ -99,6 +102,7 @@
     {
       "slug": "what-is-safe-to-spend",
       "title": "Safe to spend: the one number that keeps your budget on track",
+      "seoTitle": "Safe to spend: the one number for your budget | Valam",
       "description": "What safe to spend means, how to work it out from income, bills and savings, and why a daily number is easier to follow than a monthly budget.",
       "category": "Budgeting",
       "date": "2026-11-04",
@@ -121,7 +125,7 @@
     {
       "slug": "how-to-build-a-monthly-budget-that-works",
       "title": "How to build a monthly budget that actually works",
-      "description": "A simple five step method to build a monthly budget you can stick to, with a worked example in rupees.",
+      "description": "A simple five step method to build a monthly budget you can stick to, covering income, fixed bills, savings and daily spending, with a worked example in rupees.",
       "category": "Budgeting",
       "date": "2026-11-02",
       "readMinutes": 5,
@@ -149,6 +153,7 @@
     {
       "slug": "subscription-audit-cut-recurring-costs",
       "title": "Do a subscription audit and cut recurring costs in one evening",
+      "seoTitle": "Subscription audit: cut recurring costs | Valam",
       "description": "Streaming, apps, gym and cloud storage add up quietly. A simple one evening subscription audit to find what you pay for and cancel what you do not use.",
       "category": "Saving",
       "date": "2026-10-31",
@@ -193,6 +198,7 @@
     {
       "slug": "24-hour-rule-stop-impulse-buying",
       "title": "The 24 hour rule: a simple way to stop impulse buying",
+      "seoTitle": "The 24 hour rule to stop impulse buying | Valam",
       "description": "Why waiting 24 hours before a non essential purchase works, how to set your own limit, and how a cooling-off wishlist helps you spend on what you value.",
       "category": "Habits",
       "date": "2026-10-25",
@@ -214,6 +220,7 @@
     {
       "slug": "personal-finance-roadmap-six-levels",
       "title": "A personal finance roadmap: six levels from foundation to independence",
+      "seoTitle": "Personal finance roadmap: six levels | Valam",
       "description": "A step by step money roadmap for India, from tracking spending and an emergency fund to clearing debt, insurance, investing and financial independence.",
       "category": "Planning",
       "date": "2026-10-22",
@@ -241,7 +248,7 @@
     {
       "slug": "emi-vs-prepayment-how-to-pay-off-a-loan-faster",
       "title": "EMI or prepayment: how to pay off a loan faster",
-      "description": "Learn how loan interest works and when a small extra payment saves the most money.",
+      "description": "Learn how EMI interest is calculated, why early extra payments save the most, and how to decide between prepaying your loan and investing the money.",
       "category": "Loans",
       "date": "2026-10-20",
       "readMinutes": 6,
@@ -264,7 +271,8 @@
     {
       "slug": "why-your-finance-app-should-work-offline",
       "title": "Why your finance app should work offline and keep data on your phone",
-      "description": "What happens to your data in a typical money app, and why on-device storage and AI are a safer design.",
+      "seoTitle": "Why your finance app should work offline | Valam",
+      "description": "What happens to your data in a typical money app, and why on-device storage and on-device AI are a safer design that also works without internet.",
       "category": "Privacy",
       "date": "2026-10-12",
       "readMinutes": 5,
@@ -285,7 +293,8 @@
     {
       "slug": "how-to-split-expenses-with-friends-without-awkwardness",
       "title": "How to split expenses with friends without the awkwardness",
-      "description": "Practical tips for tracking shared costs, settling up on time and keeping friendships healthy.",
+      "seoTitle": "How to split expenses with friends | Valam",
+      "description": "Practical tips for tracking shared costs with friends and family, settling up on time and keeping the money conversation easy and friendships healthy.",
       "category": "Shared money",
       "date": "2026-10-05",
       "readMinutes": 4,
@@ -308,7 +317,7 @@
     {
       "slug": "emergency-fund-how-much-do-you-need",
       "title": "Emergency fund: how much do you really need?",
-      "description": "A clear way to work out the size of your emergency fund, where to keep it and how to build it step by step.",
+      "description": "A clear way to work out how big your emergency fund should be, where to keep it and how to build it step by step, with examples in rupees.",
       "category": "Saving",
       "date": "2026-09-28",
       "readMinutes": 5,

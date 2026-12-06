@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 
 export function PageHero({ title, intro, crumbs, children }: { title: string; intro?: string; crumbs: { label: string; href?: string }[]; children?: ReactNode }) {
   return (

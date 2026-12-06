@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { Badge, IconBox } from "@/components/ui";
 import type { Guide } from "@/lib/content";
 

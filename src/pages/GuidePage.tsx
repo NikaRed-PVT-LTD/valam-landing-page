@@ -1,4 +1,5 @@
-import { Link, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { CtaBand } from "@/components/blocks/CtaBand";
 import { GuideCard } from "@/components/guides/GuideCard";
 import { PageHero } from "@/components/layout/PageHero";

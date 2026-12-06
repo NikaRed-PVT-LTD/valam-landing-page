@@ -30,12 +30,12 @@ fs.writeFileSync(path.join(dist, "404.html"), template.replace("<!--head-tags-->
 
 const lastmod = (r) => r.modified ?? r.published ?? site.lastUpdatedIso;
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes
-  .map((r) => `  <url><loc>${site.url}${r.path === "/" ? "/" : r.path}</loc><lastmod>${lastmod(r)}</lastmod><priority>${r.priority}</priority></url>`)
+  .map((r) => `  <url><loc>${site.url}${r.path === "/" ? "/" : r.path + "/"}</loc><lastmod>${lastmod(r)}</lastmod><priority>${r.priority}</priority></url>`)
   .join("\n")}\n</urlset>\n`;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 
-const llms = `# ${site.name}\n\n> ${site.footer.blurb}\n\n## Pages\n${routes.map((r) => `- [${r.title}](${site.url}${r.path}): ${r.description}`).join("\n")}\n`;
+const llms = `# ${site.name}\n\n> ${site.footer.blurb}\n\n## Pages\n${routes.map((r) => `- [${r.title}](${site.url}${r.path === "/" ? "/" : r.path + "/"}): ${r.description}`).join("\n")}\n`;
 fs.writeFileSync(path.join(dist, "llms.txt"), llms);
 fs.rmSync(path.join(root, "dist-ssr"), { recursive: true, force: true });
 console.log(`done: ${routes.length} routes, ${blog.posts.length} posts`);

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { Icon } from "@/components/ui";
 import { formatDate, type Post } from "@/lib/content";
 

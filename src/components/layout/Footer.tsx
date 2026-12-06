@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { site } from "@/lib/content";
 
 export function Footer() {

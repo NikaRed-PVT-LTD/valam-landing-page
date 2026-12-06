@@ -20,4 +20,9 @@ export const guideBySlug = (slug?: string) => guides.guides.find((g) => g.slug =
 export const formatDate = (iso: string) =>
   new Date(iso + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
-export const absUrl = (path: string) => (path.startsWith("http") ? path : site.url + path);
+// GitHub Pages serves every page as a folder and 301s /x to /x/, so canonical URLs use the trailing slash.
+export const absUrl = (path: string) => {
+  if (path.startsWith("http")) return path;
+  const isPage = path !== "/" && !path.endsWith("/") && !/\.[a-z0-9]+$/i.test(path);
+  return site.url + (isPage ? path + "/" : path);
+};

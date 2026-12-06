@@ -1,4 +1,5 @@
-import { Link, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { ArticleBody } from "@/components/blog/ArticleBody";
 import { PostCard } from "@/components/blog/PostCard";
 import { PageHero } from "@/components/layout/PageHero";
@@ -10,7 +11,9 @@ export default function BlogPost() {
   const { slug } = useParams();
   const post = blog.posts.find((p) => p.slug === slug);
   if (!post) return <NotFound />;
-  const more = blog.posts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  // Next three posts in order (wrapping round), so every article gets internal links from its neighbours.
+  const idx = blog.posts.indexOf(post);
+  const more = [1, 2, 3].map((n) => blog.posts[(idx + n) % blog.posts.length]);
   return (
     <>
       <PageHero title={post.title} intro={post.description} crumbs={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }, { label: post.category }]}>

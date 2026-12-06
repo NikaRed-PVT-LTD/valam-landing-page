@@ -137,7 +137,7 @@ export function getRoutes(): RouteMeta[] {
   routes.push({
     path: "/blog",
     title: "Blog | Money guides from Valam",
-    description: home.blogIntro.subtitle,
+    description: "Short, practical money guides from Valam on budgeting, loans and EMIs, credit cards, tax, saving, habits and keeping your financial data private.",
     priority: 0.8,
     jsonLd: [breadcrumb([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }])],
   });
@@ -146,7 +146,7 @@ export function getRoutes(): RouteMeta[] {
     const path = `/blog/${p.slug}`;
     routes.push({
       path,
-      title: `${p.title} | Valam`,
+      title: (p as { seoTitle?: string }).seoTitle ?? `${p.title} | Valam`,
       description: p.description,
       image: p.image,
       type: "article",
@@ -197,7 +197,6 @@ export function headHtml(m: RouteMeta): string {
     `<meta name="description" content="${esc(m.description)}" />`,
     `<meta name="robots" content="${m.noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1"}" />`,
     `<meta name="theme-color" content="${site.themeColor}" />`,
-    `<meta name="keywords" content="${esc(site.keywords.join(", "))}" />`,
     `<link rel="canonical" href="${url}" />`,
     `<meta property="og:site_name" content="${site.name}" />`,
     `<meta property="og:locale" content="${site.locale}" />`,

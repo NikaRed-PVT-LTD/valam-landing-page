@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { SlashLink as Link } from "@/components/ui/SlashLink";
 import { Icon } from "./Icon";
 
 type Common = { variant?: "primary" | "ghost"; size?: "md" | "sm"; arrow?: boolean; children: ReactNode; className?: string };

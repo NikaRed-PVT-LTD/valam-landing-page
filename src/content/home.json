@@ -7,7 +7,8 @@
     "eyebrow": "Private by design",
     "title": "Your money, understood. Your data, yours alone.",
     "highlight": "yours alone",
-    "subtitle": "Valam brings your accounts, cards, loans, goals and shared expenses into one calm place. Mathi, your AI coach, answers on your phone, so your finances never have to leave it.",
+    "subtitle": "Valam brings your accounts, cards, loans, goals and shared expenses into one calm place. Mathi, your AI coach, answers on your phone, and your finances stay there unless you turn on an optional cloud feature.",
+    "availability": "Free on Android · iPhone coming soon",
     "primaryCta": {
       "label": "Get the app",
       "href": "/#download"
@@ -60,6 +61,7 @@
     {
       "value": 256,
       "suffix": "-bit",
+      "countUp": false,
       "label": "encryption protecting your vault"
     }
   ],
@@ -335,16 +337,16 @@
         "highlight": true,
         "description": "For people who want to go further with Mathi, sync and shared groups.",
         "features": [
-          "Unlimited Mathi conversations, and Mathi Full on capable phones",
-          "Think harder with 10 cloud credits a day",
-          "Encrypted sync through your own iCloud or Google Drive",
+          "Unlimited Mathi conversations, plus Mathi Full, a larger on-device model, on phones with enough memory",
+          "Think harder: send a hard question to a cloud model through our server. Off until you turn it on, 10 questions a day",
+          "Optional encrypted sync through your own iCloud or Google Drive",
           "Shared groups and splits with friends",
           "Bank SMS and email import, with card alerts sent to the right card",
           "Invite friends and get a free month for each one who subscribes"
         ]
       }
     ],
-    "note": "Plus is sold through Google Play in India. Extra Think harder credits come in packs of 50, 150 and 500 for ₹50, ₹120 and ₹390. On iPhone, Plus arrives with the App Store launch."
+    "note": "Plus is sold through Google Play in India. Need more Think harder questions? Packs of 50, 150 and 500 cost ₹50, ₹120 and ₹390, one question each. On iPhone, Plus arrives with the App Store launch."
   },
   "audiences": {
     "eyebrow": "Who it is for",
@@ -375,13 +377,16 @@
   "download": {
     "id": "download",
     "title": "Take control of your money, privately",
-    "body": "Valam is out now on Google Play. The iPhone app is on its way, so leave your email and we will tell you the day it lands on the App Store.",
+    "body": "Valam is out now on Google Play. The iPhone app is on its way.",
     "formLabel": "Email address",
     "placeholder": "you@example.com",
     "button": "Notify me",
+    "playCta": "Get it on Google Play",
+    "playNote": "Free to download. No sign up.",
+    "iosLabel": "On iPhone? Leave your email and we will tell you the day it lands on the App Store.",
     "success": "Thank you. We will email you when Valam is on the App Store.",
-    "error": "Please enter a valid email address.",
-    "consent": "We only use your email to tell you about the iPhone launch. Email dpo@valam.io to be removed any time. See our Privacy Policy.",
+    "error": "That email looks incomplete. Check it has an @ and a domain, like name@gmail.com.",
+    "consent": "We only use your email to tell you about the iPhone launch. Email support@valam.io to be removed any time. See our Privacy Policy.",
     "storesLabel": "Get Valam on",
     "endpoint": ""
   },

@@ -12,5 +12,6 @@ const tree = (
     </BrowserRouter>
   </StrictMode>
 );
-if (root.hasChildNodes()) hydrateRoot(root, tree);
+// The dev server ships only the <!--app-html--> placeholder comment; hydrate only real prerendered markup.
+if (root.firstElementChild) hydrateRoot(root, tree);
 else createRoot(root).render(tree);

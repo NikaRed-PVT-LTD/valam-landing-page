@@ -7,7 +7,7 @@ export function Stats() {
       <div className="stats">
         {home.stats.map((s, i) => (
           <Reveal key={s.label} delay={i * 0.08}>
-            <div className="stat"><Counter value={s.value} suffix={s.suffix} /><span>{s.label}</span></div>
+            <div className="stat"><Counter value={s.value} suffix={s.suffix} countUp={"countUp" in s ? s.countUp : true} /><span>{s.label}</span></div>
           </Reveal>
         ))}
       </div>

@@ -1,14 +1,20 @@
 import { useEffect, useRef, useState } from "react";
-import { PhoneFrame, Reveal, Section } from "@/components/ui";
+import { useReducedMotion } from "framer-motion";
+import { Icon, PhoneFrame, Reveal, Section } from "@/components/ui";
 import { home } from "@/lib/content";
 
 const mmss = (t: number) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
 
-/** Silent looping tour that plays only while on screen. No player UI is shown. */
+/** Silent looping tour that plays only while on screen, with a pause control. Never autoplays under reduced motion. */
 export function VideoSection({ bare }: { bare?: boolean }) {
   const v = home.video;
   const ref = useRef<HTMLVideoElement>(null);
   const [time, setTime] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const reduce = useReducedMotion();
+  // Once the visitor pauses (or prefers reduced motion), scrolling never restarts the video.
+  const held = useRef(false);
+  useEffect(() => { if (reduce) held.current = true; }, [reduce]);
 
   // Play only while the video is on screen (and the tab is visible); pause otherwise.
   useEffect(() => {
@@ -16,7 +22,7 @@ export function VideoSection({ bare }: { bare?: boolean }) {
     if (!el) return;
     let inView = false;
     const sync = () => {
-      if (inView && !document.hidden) void el.play().catch(() => {});
+      if (inView && !document.hidden && !held.current) void el.play().catch(() => {});
       else el.pause();
     };
     const io = new IntersectionObserver(([e]) => { inView = e.isIntersecting; sync(); }, { threshold: 0.35 });
@@ -25,6 +31,13 @@ export function VideoSection({ bare }: { bare?: boolean }) {
     return () => { io.disconnect(); document.removeEventListener("visibilitychange", sync); };
   }, []);
 
+  const toggle = () => {
+    const el = ref.current;
+    if (!el) return;
+    if (el.paused) { held.current = false; void el.play().catch(() => {}); }
+    else { held.current = true; el.pause(); }
+  };
+
   let active = 0;
   v.chapters.forEach((c, i) => { if (time >= c.time) active = i; });
 
@@ -32,7 +45,8 @@ export function VideoSection({ bare }: { bare?: boolean }) {
     const el = ref.current;
     if (!el) return;
     el.currentTime = t;
-    void el.play();
+    held.current = false;
+    void el.play().catch(() => {});
   };
 
   return (
@@ -53,9 +67,15 @@ export function VideoSection({ bare }: { bare?: boolean }) {
               controlsList="nodownload noplaybackrate nofullscreen noremoteplayback"
               aria-label={v.captions}
               onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+              onPlay={() => setPlaying(true)}
+              onPause={() => setPlaying(false)}
               style={{ objectFit: "cover", background: "#000", pointerEvents: "none" }}
             />
           </PhoneFrame>
+          <button type="button" className="video-toggle" onClick={toggle} aria-label={playing ? "Pause tour video" : "Play tour video"}>
+            <Icon name={playing ? "pause" : "play"} size={16} />
+            {playing ? "Pause" : "Play"}
+          </button>
         </Reveal>
         <Reveal delay={0.15}>
           <h3 style={{ fontSize: 24 }}>What you will see</h3>

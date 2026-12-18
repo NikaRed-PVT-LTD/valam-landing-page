@@ -19,9 +19,12 @@ export function Header() {
           <img src={site.logo} alt="" width={36} height={36} />
           {site.name}
         </Link>
+        <div className="header__end">
+        <Button href={site.cta.href} size="sm" className="header__cta">{site.cta.label}</Button>
         <button className="menu-btn" aria-label="Toggle menu" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen((o) => !o)}>
           <Icon name={open ? "x" : "menu"} />
         </button>
+        </div>
         <nav id="main-nav" aria-label="Main" className={`nav ${open ? "is-open" : ""}`} onClick={() => setOpen(false)}>
           {site.nav.map((n) => (
             <Link key={n.href} className="link" to={n.href}>{n.label}</Link>

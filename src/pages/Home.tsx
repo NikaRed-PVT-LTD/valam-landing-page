@@ -1,31 +1,27 @@
-import { Audiences } from "@/components/sections/Audiences";
 import { BlogPreview } from "@/components/sections/BlogPreview";
 import { Compare } from "@/components/sections/Compare";
+import { DataMap } from "@/components/sections/DataMap";
 import { DownloadCta } from "@/components/sections/DownloadCta";
 import { Faq } from "@/components/sections/Faq";
-import { Features } from "@/components/sections/Features";
+import { FeatureSplit } from "@/components/sections/FeatureSplit";
 import { Hero } from "@/components/sections/Hero";
 import { Plus } from "@/components/sections/Plus";
-import { PrivacySection } from "@/components/sections/PrivacySection";
 import { Showcase } from "@/components/sections/Showcase";
-import { Stats } from "@/components/sections/Stats";
-import { VideoSection } from "@/components/sections/VideoSection";
 
+// Nine sections, alternating light and tint, ending on the download box.
+// The video lives on /how-it-works (the hero's "Watch how it works" goes there).
 export default function Home() {
   return (
     <>
       <Hero />
-      <Stats />
       <Compare />
-      <Features limit={4} />
+      <FeatureSplit limit={4} />
       <Showcase />
-      <VideoSection />
-      <PrivacySection limit={3} />
-      <Audiences />
+      <DataMap />
       <Plus />
+      <BlogPreview />
       <Faq limit={5} />
       <DownloadCta />
-      <BlogPreview />
     </>
   );
 }

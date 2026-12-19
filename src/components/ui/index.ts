@@ -3,7 +3,6 @@ export * from "./Badge";
 export * from "./Button";
 export * from "./Card";
 export * from "./Container";
-export * from "./Counter";
 export * from "./Icon";
 export * from "./PhoneFrame";
 export * from "./Reveal";

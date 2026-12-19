@@ -42,29 +42,6 @@
       }
     ]
   },
-  "stats": [
-    {
-      "value": 31,
-      "suffix": "",
-      "label": "problem detectors watching your money"
-    },
-    {
-      "value": 187,
-      "suffix": "",
-      "label": "plain language money guides built in"
-    },
-    {
-      "value": 0,
-      "suffix": "",
-      "label": "ads or trackers inside the app"
-    },
-    {
-      "value": 256,
-      "suffix": "-bit",
-      "countUp": false,
-      "label": "encryption protecting your vault"
-    }
-  ],
   "problem": {
     "eyebrow": "Why Valam",
     "title": "Money apps ask for everything. Valam asks for nothing.",
@@ -75,8 +52,8 @@
         "items": [
           "Upload your transactions",
           "Show ads based on your spending",
-          "Stop working without internet",
-          "Lock insights behind accounts"
+          "Need internet to show your own numbers",
+          "Make you sign up before you start"
         ],
         "tone": "bad"
       },
@@ -142,7 +119,7 @@
   "showcase": {
     "eyebrow": "Mathi makes it easy",
     "title": "Skip the spreadsheets. Just ask Mathi.",
-    "subtitle": "Real questions, answered with your own numbers.",
+    "subtitle": "Real questions, answered with your own numbers. The free app includes one Mathi question to try it; Plus makes Mathi unlimited.",
     "screens": [
       {
         "id": "safe",
@@ -337,8 +314,8 @@
         "highlight": true,
         "description": "For people who want to go further with Mathi, sync and shared groups.",
         "features": [
-          "Unlimited Mathi conversations, plus Mathi Full, a larger on-device model, on phones with enough memory",
-          "Think harder: send a hard question to a cloud model through our server. Off until you turn it on, 10 questions a day",
+          "Unlimited Mathi. On phones with enough memory, a larger on-device version (Mathi Full) gives fuller answers",
+          "Ask a cloud model your hardest questions, up to 10 a day (Think harder). Off until you turn it on, and sent through our server",
           "Optional encrypted sync through your own iCloud or Google Drive",
           "Shared groups and splits with friends",
           "Bank SMS and email import, with card alerts sent to the right card",
@@ -346,7 +323,7 @@
         ]
       }
     ],
-    "note": "Plus is sold through Google Play in India. Need more Think harder questions? Packs of 50, 150 and 500 cost ₹50, ₹120 and ₹390, one question each. On iPhone, Plus arrives with the App Store launch."
+    "note": "Plus is sold through Google Play in India. On iPhone, Plus arrives with the App Store launch. Extra Think harder packs are on the pricing page."
   },
   "audiences": {
     "eyebrow": "Who it is for",
@@ -378,17 +355,16 @@
     "id": "download",
     "title": "Take control of your money, privately",
     "body": "Valam is out now on Google Play. The iPhone app is on its way.",
-    "formLabel": "Email address",
-    "placeholder": "you@example.com",
-    "button": "Notify me",
     "playCta": "Get it on Google Play",
     "playNote": "Free to download. No sign up.",
-    "iosLabel": "On iPhone? Leave your email and we will tell you the day it lands on the App Store.",
-    "success": "Thank you. We will email you when Valam is on the App Store.",
-    "error": "That email looks incomplete. Check it has an @ and a domain, like name@gmail.com.",
-    "consent": "We only use your email to tell you about the iPhone launch. Email support@valam.io to be removed any time. See our Privacy Policy.",
-    "storesLabel": "Get Valam on",
-    "endpoint": ""
+    "iosLabel": "On iPhone? Email us and we will tell you the day Valam lands on the App Store.",
+    "iosCta": "Email us to hear first",
+    "iosSubject": "Valam iPhone launch",
+    "iosBody": "Please tell me when Valam is on the App Store.",
+    "androidLabel": "On Android?",
+    "consentBefore": "We only use your email to tell you about the iPhone launch. To be removed, write to ",
+    "consentMiddle": ". See our ",
+    "consentLink": "Privacy Policy"
   },
   "faqIntro": {
     "id": "faq",
@@ -455,6 +431,43 @@
       "title": "Questions, answered",
       "intro": "Cannot find what you need? Write to us and we will reply.",
       "crumb": "FAQ"
+    }
+  },
+  "dataMap": {
+    "title": "Built so we could not read your data even if we wanted to",
+    "subtitle": "Here is everywhere your money data can go. Only the first place is on by default.",
+    "phone": {
+      "name": "On your phone",
+      "tag": "Always",
+      "items": [
+        "Your ledger, attachments and Mathi chats, encrypted on the device",
+        "Mathi's everyday answers, worked out on the phone itself",
+        "The key to your vault, locked by your phone's security chip and opened by Face ID, fingerprint or PIN",
+        "A recovery key shown once, held only by you"
+      ]
+    },
+    "optional": [
+      {
+        "name": "Your own cloud",
+        "tag": "Plus · off until you turn it on",
+        "body": "Encrypted sync through your own iCloud or Google Drive."
+      },
+      {
+        "name": "Our server",
+        "tag": "Plus · off until you turn it on",
+        "body": "Only what you switch on: Think harder questions you send to a cloud model, up to 10 a day, and shared groups, whose bills and names are sealed with the group's key so the server sees only who is in a group and when entries were added."
+      }
+    ],
+    "footer": "No ads, no analytics SDKs and no selling of data, anywhere.",
+    "link": {
+      "label": "More on privacy and security",
+      "href": "/privacy"
+    }
+  },
+  "featureSplit": {
+    "image": {
+      "src": "/images/screens/activity.jpg",
+      "alt": "Valam activity calendar showing spending by day"
     }
   }
 }

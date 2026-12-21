@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-shop="zepto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Connect Zepto to Maligai</title>
+<meta name="description" content="Return to Maligai after signing in to Zepto.">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="stylesheet" href="/maligai/connect/connect.css">
+</head>
+<body>
+<main>
+  <p class="mark">Maligai · மளிகை</p>
+  <section id="ok" hidden>
+    <h1>One more tap</h1>
+    <p>You signed in to Zepto. Go back to Maligai to finish connecting.</p>
+    <a class="btn" href="maligai://home">Finish in Maligai</a>
+    <p class="foot">If nothing opens, open Maligai yourself and connect Zepto again.</p>
+  </section>
+  <section id="cancelled" hidden>
+    <h1>Zepto isn’t connected</h1>
+    <p>You didn’t give permission, so nothing changed. Maligai works without it.</p>
+    <a class="btn" href="maligai://home">Back to Maligai</a>
+  </section>
+  <section id="failed" hidden>
+    <h1>Zepto couldn’t connect</h1>
+    <p>The sign-in didn’t finish. Open Maligai and try connecting Zepto again.</p>
+    <a class="btn" href="maligai://home">Back to Maligai</a>
+  </section>
+  <section id="none" hidden>
+    <h1>Connect Zepto from the app</h1>
+    <p>This page finishes connecting Zepto to Maligai, the grocery list and budget app. Start from Maligai on your phone.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=app.valam.maligai">Maligai on Google Play</a>
+  </section>
+  <noscript><h1>Go back to Maligai</h1><p>This page needs JavaScript to finish. Open Maligai and connect Zepto again with JavaScript on.</p></noscript>
+  <p class="foot">Maligai never sees your Zepto password. This page doesn’t save your sign-in. <a href="/privacy-policy/">Privacy</a></p>
+</main>
+<script src="/maligai/connect/connect.js"></script>
+</body>
+</html>

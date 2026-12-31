@@ -48,7 +48,7 @@
       "list": [
         "RevenueCat, to show Plus prices from the App Store or Google Play, using a random id that isn't linked to you.",
         "Firebase App Check (Google), which confirms to Valam's server that it is talking to the real app.",
-        "Hugging Face and GitHub, from which Mathi's and the voice models are downloaded."
+        "Valam's storage on Google Cloud, from which Mathi's own model is downloaded, and Hugging Face and GitHub, from which other models and the voices are downloaded."
       ]
     },
     {
@@ -80,7 +80,8 @@
         "A Maligai account is a Valam account. Signing in shows the same notice and \"I'm 18 or older and I agree\", and the account holds what section 4 describes. Each account gets one free month of Valam Plus in Maligai, separate from Valam's, and we record which app gave each free month and when.",
         "Sync (only if you turn it on): your lists, prices and budget are sealed with your recovery key before they leave the phone, then kept in your own iCloud or Google Drive, or on Valam's server with the hosted add-on. We can't read them. Valam's server also records where your sealed copy is kept (iCloud, Google Drive or Valam's server), so your other phones can find it.",
         "Google Drive on iPhone: if you choose it, Maligai signs in to Google with access only to its own app folder in your Drive, and keeps that sign-in encrypted on your phone.",
-        "Permissions: Maligai asks only for Face ID, fingerprint or your phone PIN to unlock. It doesn't read SMS, contacts or location, and doesn't use the microphone.",
+        "Mathi in Maligai answers on your phone from your lists, prices and budget. Think harder works as section 4 describes, with Maligai's figures instead of Valam's: list names, items you typed yourself, wish names and anything about your family are left out.",
+        "Permissions: Maligai asks for Face ID, fingerprint or your phone PIN to unlock. If you choose to speak to Mathi, it also asks for the microphone and speech recognition. On iPhone your voice is turned into text on the phone; on Android, your phone's own speech service does it. Maligai doesn't keep the recording. It doesn't read SMS, contacts or location.",
         "Delete account in Maligai's Settings deletes your Valam account, for both apps, as section 11 describes. Erase all data in Maligai's Settings deletes what is on your phone."
       ]
     },
@@ -130,7 +131,7 @@
         "Google Gemini: optional Think harder requests",
         "RevenueCat, Apple and Google: prices, subscriptions and purchases",
         "Apple iCloud or Google Drive: optional sync into your own storage account, which we cannot read",
-        "Hugging Face and GitHub: downloads of Mathi's and the voice models"
+        "Hugging Face and GitHub: downloads of other models and the voices (Mathi's own model comes from Valam's storage on Google Cloud)"
       ]
     },
     {
